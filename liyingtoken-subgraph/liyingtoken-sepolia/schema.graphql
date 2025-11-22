@@ -1,0 +1,9 @@
+type Transfer @entity(immutable: true) {
+  id: ID!              # 通常：txHash + "-" + logIndex
+  from: Bytes!
+  to: Bytes!
+  value: BigInt!
+  txHash: Bytes!
+  blockNumber: BigInt!
+  timestamp: BigInt!
+}

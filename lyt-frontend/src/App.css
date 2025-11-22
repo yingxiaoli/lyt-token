@@ -1,0 +1,280 @@
+/* Light Theme — Clean Modern UI */
+
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #1f2937;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+}
+
+.lyt-app {
+  min-height: 100vh;
+}
+
+/* 顶部 Header */
+
+.lyt-header {
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.lyt-logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.lyt-header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.lyt-network-pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  font-size: 12px;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.lyt-account-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f8fafc;
+  border: 1px solid #dbeafe;
+  font-size: 12px;
+  color: #1e40af;
+}
+
+.lyt-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+}
+
+.lyt-dot-online {
+  background: #22c55e;
+}
+
+/* Buttons */
+
+.lyt-primary-button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.05s ease, box-shadow 0.1s ease;
+}
+
+.lyt-primary-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.3);
+}
+
+.lyt-primary-button:disabled {
+  opacity: 0.6;
+}
+
+.lyt-ghost-button {
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  font-size: 12px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.lyt-link-button {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+/* Layout */
+
+.lyt-main {
+  display: flex;
+  gap: 24px;
+  padding: 24px 32px 32px;
+}
+
+.lyt-left-column {
+  flex: 0 0 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lyt-right-column {
+  flex: 1;
+}
+
+/* Card */
+
+.lyt-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px 24px 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.lyt-card-title {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.lyt-label {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.lyt-address {
+  margin-top: 4px;
+  font-size: 12px;
+  word-break: break-all;
+  color: #0f172a;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+.lyt-balance {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 4px;
+  color: #1e293b;
+}
+
+.lyt-muted {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* Inputs */
+
+.lyt-input-label {
+  font-size: 12px;
+  color: #475569;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+.lyt-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  margin-right: 6px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 13px;
+}
+/* 包裹输入框，用来控制左右空隙 */
+.lyt-input-wrapper {
+  padding-right: 10px;  /* 🔥 右侧留 10px 空隙 */
+}
+
+/* 输入框自己占满 wrapper 内部 */
+.lyt-input {
+  width: 100%;
+  box-sizing: border-box;
+}
+.lyt-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px #3b82f6;
+}
+
+.lyt-full-width {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* Tabs */
+
+.lyt-tabs {
+  display: inline-flex;
+  background: #e2e8f0;
+  border-radius: 999px;
+  padding: 2px;
+  margin-top: 8px;
+}
+
+.lyt-tab {
+  border: none;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  background: transparent;
+  color: #475569;
+  cursor: pointer;
+}
+
+.lyt-tab-active {
+  background: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  color: #1e293b;
+}
+
+/* Table */
+
+.lyt-table-wrapper {
+  margin-top: 14px;
+  max-height: 480px;
+  overflow: auto;
+}
+
+.lyt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.lyt-table th,
+.lyt-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 6px 8px;
+}
+
+.lyt-table th {
+  background: #f8fafc;
+  position: sticky;
+  top: 0;
+  color: #64748b;
+  text-align: left;
+}
+
+.lyt-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .lyt-main {
+    flex-direction: column;
+  }
+}
