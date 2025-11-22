@@ -50,23 +50,23 @@ function App() {
     if (!account) return "";
     return `${account.slice(0, 6)}...${account.slice(-4)}`;
   }, [account]);
-useEffect(() => {
-  if (!library?.on) return;
+  useEffect(() => {
+    if (!library?.on) return;
 
-  const handleAccountsChanged = (accounts: string[]) => {
-    console.log("MetaMask accounts changed:", accounts);
-    if (accounts.length > 0) {
-      // 自动重新激活
-      activate(injected);
-    }
-  };
+    const handleAccountsChanged = (accounts: string[]) => {
+      console.log("MetaMask accounts changed:", accounts);
+      if (accounts.length > 0) {
+        // 自动重新激活
+        activate(injected);
+      }
+    };
 
-  library.on("accountsChanged", handleAccountsChanged);
+    library.on("accountsChanged", handleAccountsChanged);
 
-  return () => {
-    library.removeListener("accountsChanged", handleAccountsChanged);
-  };
-}, [library, activate]);
+    return () => {
+      library.removeListener("accountsChanged", handleAccountsChanged);
+    };
+  }, [library, activate]);
   const connectWallet = async () => {
     try {
       await activate(injected);
@@ -271,28 +271,28 @@ useEffect(() => {
             {active && (
               <>
                 <label className="lyt-input-label">
-  收款地址
-  <div className="lyt-input-wrapper">
-    <input
-      className="lyt-input"
-      placeholder="0x..."
-      value={to}
-      onChange={(e) => setTo(e.target.value)}
-    />
-  </div>
-</label>
+                  收款地址
+                  <div className="lyt-input-wrapper">
+                    <input
+                      className="lyt-input"
+                      placeholder="0x..."
+                      value={to}
+                      onChange={(e) => setTo(e.target.value)}
+                    />
+                  </div>
+                </label>
 
-<label className="lyt-input-label">
-  数量（LYT）
-  <div className="lyt-input-wrapper">
-    <input
-      className="lyt-input"
-      placeholder="10"
-      value={amount}
-      onChange={(e) => setAmount(e.target.value)}
-    />
-  </div>
-</label>
+                <label className="lyt-input-label">
+                  数量（LYT）
+                  <div className="lyt-input-wrapper">
+                    <input
+                      className="lyt-input"
+                      placeholder="10"
+                      value={amount}
+                      onChange={(e) => setAmount(e.target.value)}
+                    />
+                  </div>
+                </label>
                 <button
                   className="lyt-primary-button lyt-full-width"
                   onClick={sendToken}
